@@ -13,7 +13,7 @@ app.use(userRoutes);
 app.use(postsRoutes);
 const start = async () => {
   const connectDb = await mongoose.connect(
-    "mongodb+srv://tanmayjoshi411_db_user:JylhdyihlAewqX5U@cluster0.9umfsgk.mongodb.net/?appName=Cluster0",
+    process.env.MONGO_URL,
   );
   console.log("Connected to MongoDB");
 
