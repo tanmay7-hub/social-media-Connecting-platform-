@@ -1,9 +1,9 @@
-import e from "express";
-import mongoose, { Mongoose } from "mongoose";
+import express from "express";
+import mongoose from "mongoose";
 
-const postSchema=new Mongoose.Schema({
+const postSchema=new mongoose.Schema({
              userId:{
-               type:mongoose.Schema.Types.ObjectId,
+                type:mongoose.Schema.Types.ObjectId,
                 ref:"User",
              },
              body:{

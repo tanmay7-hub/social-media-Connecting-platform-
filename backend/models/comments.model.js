@@ -1,6 +1,4 @@
 import mongoose from "mongoose";
-import { ref } from "pdfkit";
-
 const commentSchema=new mongoose.Schema({
     postId:{
       type:mongoose.Schema.Types.ObjectId,

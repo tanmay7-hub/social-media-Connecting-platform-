@@ -1,0 +1,109 @@
+###
+POST  http://localhost:9000/login 
+Content-Type:application/json
+
+{
+    "email":"tanmayjoshi411@gmail.com",
+    "password":"tanmay"
+}   
+
+###
+POST http://localhost:9000/register
+Content-Type: application/json
+
+{
+    "name":"rahul",
+    "username":"rahul-7",
+    "email":"rahuljoshi411@gmail.com",
+    "password":"rahul"
+}
+
+###
+POST  http://localhost:9000/login 
+Content-Type:application/json
+
+{
+    "email":"rahuljoshi411@gmail.com",
+    "password":"rahul"
+}
+
+###
+
+GET  http://localhost:9000/user/get_user_and_profile
+Content-Type:application/json
+
+{
+  "token": "ee3fbe2f4b022fcb8a8dff2b0361c0b76e058d60cf84f8589fb89178b2fb2230"
+}
+
+###
+GET  http://localhost:9000/user/get_all_users
+
+
+###
+POST  http://localhost:9000/update_profile_data
+Content-Type: application/json
+
+{
+    "token": "ee3fbe2f4b022fcb8a8dff2b0361c0b76e058d60cf84f8589fb89178b2fb2230",
+    "bio":"hii my name is tanmay .A mern stack developer and currently working in a social media app",
+    "currentPost":"SDE-2",
+    "pastWork":
+    [
+        {
+           "company":"Microsoft",
+           "position":"SDE-2",
+           "years":"2+"
+        }
+    ],
+    "education":
+    [
+        {
+           "School":"IIT",
+           "degree":"Btech",
+           "fieldofStudy":"2024-2028"
+        }
+    ]
+
+}
+
+###
+POST  http://localhost:9000/user/send_connection_request
+Content-Type: application/json
+
+{
+    "token":"58e5f11b1f27ebeaea6ea1c75b13ea8dcb48cbed7583a031e1d15b94a57aff6e",
+    "connectionid":"698a31652a11d9113f9c98da"
+}
+
+###
+GET http://localhost:9000/user/get_my_connection
+Content-Type: application/json
+
+{
+    "token": "5833afcf7b550e6f5daafac8ee32e766d033f62fb3283c4d7ff5891aee765fd9"
+}
+
+###
+POST http://localhost:9000/user/accept_connection
+Content-Type: application/json
+
+{
+    "token":"5833afcf7b550e6f5daafac8ee32e766d033f62fb3283c4d7ff5891aee765fd9",
+    "requestid":"698db621b72d2a7e4e4ba7bd",
+    "action":"accept"
+}
+
+
+
+###
+GET  http://localhost:9000/get_all_post
+
+###
+POST http://localhost:9000/delete_post
+Content-Type: application/json
+
+{
+    "postId":"69903faaa0ccaa1c811bf34c",
+    "token":"5833afcf7b550e6f5daafac8ee32e766d033f62fb3283c4d7ff5891aee765fd9"
+}
